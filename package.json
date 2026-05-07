@@ -1,0 +1,54 @@
+{
+  "name": "@phoenixaihub/spec-lint",
+  "version": "0.1.0",
+  "description": "Analyze task specifications for AI agent readiness. Scores PRDs, tickets, and markdown specs for clarity, completeness, and executability.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "spec-lint": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "spec",
+    "lint",
+    "specification",
+    "prd",
+    "ai-agent",
+    "readiness",
+    "analysis",
+    "quality"
+  ],
+  "author": "Phoenix Assistant",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phoenix-assistant/spec-lint.git"
+  },
+  "homepage": "https://github.com/phoenix-assistant/spec-lint#readme",
+  "bugs": {
+    "url": "https://github.com/phoenix-assistant/spec-lint/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  }
+}
